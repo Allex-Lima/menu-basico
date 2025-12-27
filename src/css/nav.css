@@ -1,0 +1,39 @@
+nav {
+    background-color: #333;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav li a {
+    display: inline-block;
+    color: #fff;
+    padding: 13px;
+
+    /* border: 1px solid #fff; */
+    font-size: 1.1rem;
+}
+
+nav li a:hover {
+    background-color: red;
+    cursor: pointer;
+}
+
+.dropdown-menu {
+    position: absolute;
+    box-shadow: 0 0 2px blueviolet;
+    background-color: #333;
+    display: none;
+}
+
+.dropdown-menu a {
+    display: block;
+    color: white;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+
